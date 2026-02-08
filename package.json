@@ -1,0 +1,26 @@
+{
+  "name": "vysta-virtual-tours",
+  "version": "1.0.0",
+  "description": "AI-Powered Virtual Tours for WordPress",
+  "author": "Vysta",
+  "license": "GPL-2.0-or-later",
+  "main": "build/index.js",
+  "scripts": {
+    "build": "wp-scripts build",
+    "start": "wp-scripts start",
+    "packages-update": "wp-scripts packages-update"
+  },
+  "dependencies": {
+    "@photo-sphere-viewer/core": "^5.7.0",
+    "@photo-sphere-viewer/markers-plugin": "^5.7.0",
+    "@tensorflow/tfjs": "^4.17.0",
+    "@tensorflow-models/coco-ssd": "^2.2.3",
+    "three": "^0.160.0"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^27.0.0",
+    "@wordpress/components": "^26.0.0",
+    "@wordpress/element": "^6.0.0",
+    "@wordpress/i18n": "^5.0.0"
+  }
+}

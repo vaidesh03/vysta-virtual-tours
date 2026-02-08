@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# System Files
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE Files
+.vscode/
+.idea/
+
+# Build Folder (Optional: Keep this line if you want to build on the server. Remove it if you want to commit the finished app.)
+# build/
